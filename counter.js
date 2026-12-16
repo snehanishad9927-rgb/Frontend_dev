@@ -1,2 +1,4 @@
 let count=0;
-// njghjg
+function updateCount(){
+    document.getElementById("count").innerHTML=count;
+}
